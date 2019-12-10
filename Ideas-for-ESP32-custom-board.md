@@ -5,5 +5,10 @@
 - Energy monitoring IC ATM90E36A? 
   - https://hackaday.io/project/166859/logs 
   - https://github.com/mastrogippo/ATM90E3x-interface-firmware 
+  - https://www.tindie.com/products/whatnick/atm90e3x-devkit/
+  - https://github.com/whatnick/ATM90E36_Breakout
+  - https://github.com/whatnick/ATM90E36_Arduino
+
+ 
 - RTC? Use EP32 internal RTC? 
 - Direct LCD connection? 
