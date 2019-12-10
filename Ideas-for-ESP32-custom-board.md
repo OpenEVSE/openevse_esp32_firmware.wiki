@@ -8,6 +8,7 @@
   - https://www.tindie.com/products/whatnick/atm90e3x-devkit/
   - https://github.com/whatnick/ATM90E36_Breakout
   - https://github.com/whatnick/ATM90E36_Arduino
+  - https://www.tindie.com/products/whatnick/atm90e26-breakout/
 
  
 - RTC? Use EP32 internal RTC? 
