@@ -12,4 +12,4 @@
 
  
 - RTC? Use EP32 internal RTC? 
-- Direct LCD connection? 
+- Direct LCD connection? and button(s)? RGB LED? NeoPixels?
